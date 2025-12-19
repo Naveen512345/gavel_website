@@ -1,0 +1,23 @@
+# Gavel - AI-Powered eDiscovery for Australian Law Firms
+# https://gavel.au
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://gavel.au/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
